@@ -21,10 +21,10 @@
 	"license": "MIT",
 	"dependencies": {
 		"@distube/ytsr": "^2.0.4",
-		"@napi-rs/canvas": "^1.0.2",
-		"discord.js": "^14.27.0",
-		"dotenv": "^17.4.2",
-		"pm2": "^7.0.3",
+		"@napi-rs/canvas": "^1.2.1",
+		"discord.js": "^14.28.1",
+		"dotenv": "^18.0.10",
+		"pm2": "^7.1.3",
 		"sequelize": "^6.37.8",
 		"sqlite3": "^6.0.1",
 		"validator": "^13.15.35"
